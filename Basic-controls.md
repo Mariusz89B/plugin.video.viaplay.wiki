@@ -1,4 +1,4 @@
-<p align="left"><img src="https://github.com/Mariusz89B/plugin.video.viaplay/blob/main/resources/banner.jpg?raw=true" width="30%" height="30%"></p>
+<p align="left"><img src="https://github.com/Mariusz89B/plugin.video.viaplay/blob/master/resources/banner.jpg?raw=true" width="30%" height="30%"></p>
 
 ## Basic controls
 
